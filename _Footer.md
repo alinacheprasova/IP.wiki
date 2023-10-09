@@ -1,1 +1,1 @@
-https://alinacheprasova.github.io/IP/lab2/journal.html
+ 
